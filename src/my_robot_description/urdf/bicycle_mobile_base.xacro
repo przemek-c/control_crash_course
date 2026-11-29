@@ -110,7 +110,8 @@
   <joint name="steering_joint" type="revolute">
     <parent link="base_link"/>
     <child  link="front_fork"/>
-    <origin xyz="${frame_length/2} 0 ${frame_height*0.3}" rpy="0 0 0"/>
+    <!-- <origin xyz="${frame_length/2} 0 ${frame_height*0.3}" rpy="0 0 0"/> -->
+    <origin xyz="${frame_length/2} 0 ${fork_length}" rpy="0 0 0"/>
     <axis xyz="0 0 1"/>
     <limit lower="${-pi/3}" upper="${pi/3}" effort="50" velocity="3.0"/>
   </joint>
