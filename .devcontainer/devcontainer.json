@@ -1,0 +1,14 @@
+{
+  "name": "ROS 2 Jazzy",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "ROS_DISTRO": "jazzy"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-iot.vscode-ros"]
+    }
+  }
+}
